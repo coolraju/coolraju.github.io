@@ -5,17 +5,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Raju Kumar Gupta | Full Stack Developer & Cloud Engineer</title>
+<title>Raju Kumar Gupta | Full Stack Developer & Cloud Infrastructure Specialist</title>
 
-<meta name="description" content="Raju Kumar Gupta - 15+ years experience in WHMCS, Laravel, Flutter, AWS, Google Cloud, Linux server management and DevOps.">
+<meta name="description" content="Raju Kumar Gupta - Full Stack Developer with 15+ years experience in WHMCS, Laravel, Flutter, Chrome Extension Development, AWS, GCP and Linux Server Management.">
+
+<meta name="keywords" content="WHMCS Developer, Laravel Developer, Flutter Developer, Chrome Extension Developer, AWS, GCP, Linux Administrator, PHP Developer">
+
+<meta name="author" content="Raju Kumar Gupta">
 
 <style>
 :root {
     --primary: #2563eb;
+    --primary-dark: #1d4ed8;
     --dark: #111827;
     --text: #4b5563;
     --light: #f8fafc;
     --border: #e5e7eb;
+    --white: #ffffff;
 }
 
 * {
@@ -24,21 +30,28 @@
     box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
-
-body {
-    font-family: Arial, sans-serif;
-    color: var(--dark);
-    line-height: 1.7;
+html {
+    scroll-behavior: smooth;
 }
 
-a { text-decoration: none; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    line-height: 1.7;
+    background: var(--white);
+}
+
+a {
+    text-decoration: none;
+}
 
 .container {
     max-width: 1150px;
     margin: auto;
     padding: 0 24px;
 }
+
+/* HEADER */
 
 header {
     position: sticky;
@@ -58,9 +71,12 @@ header {
 .logo {
     font-size: 24px;
     font-weight: 800;
+    color: var(--dark);
 }
 
-.logo span { color: var(--primary); }
+.logo span {
+    color: var(--primary);
+}
 
 .nav-links {
     display: flex;
@@ -73,14 +89,20 @@ header {
     font-weight: 600;
 }
 
-.nav-links a:hover { color: var(--primary); }
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
 
 .hero {
     padding: 105px 0;
-    background: linear-gradient(135deg, #eff6ff, #fff);
+    background: linear-gradient(135deg, #eff6ff, #ffffff);
 }
 
-.hero-content { max-width: 850px; }
+.hero-content {
+    max-width: 880px;
+}
 
 .tag {
     display: inline-block;
@@ -100,12 +122,15 @@ h1 {
     letter-spacing: -1px;
 }
 
-h1 span { color: var(--primary); }
+h1 span {
+    color: var(--primary);
+}
 
 .hero p {
     color: var(--text);
     font-size: 18px;
     margin-bottom: 28px;
+    max-width: 780px;
 }
 
 .btn {
@@ -116,9 +141,13 @@ h1 span { color: var(--primary); }
     border-radius: 7px;
     font-weight: bold;
     margin: 5px;
+    transition: .2s;
 }
 
-.btn:hover { background: #1d4ed8; }
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
 
 .btn-outline {
     background: transparent;
@@ -126,7 +155,16 @@ h1 span { color: var(--primary); }
     border: 1px solid var(--border);
 }
 
-section { padding: 80px 0; }
+.btn-outline:hover {
+    background: #eff6ff;
+    color: var(--primary);
+}
+
+/* SECTION */
+
+section {
+    padding: 80px 0;
+}
 
 .heading {
     text-align: center;
@@ -138,7 +176,11 @@ section { padding: 80px 0; }
     margin-bottom: 8px;
 }
 
-.heading p { color: var(--text); }
+.heading p {
+    color: var(--text);
+}
+
+/* STATS */
 
 .stats {
     display: grid;
@@ -167,7 +209,11 @@ section { padding: 80px 0; }
     font-size: 14px;
 }
 
-.about { background: var(--light); }
+/* ABOUT */
+
+.about {
+    background: var(--light);
+}
 
 .about-content {
     max-width: 850px;
@@ -176,7 +222,11 @@ section { padding: 80px 0; }
     color: var(--text);
 }
 
-.about-content p { margin-bottom: 15px; }
+.about-content p {
+    margin-bottom: 15px;
+}
+
+/* EXPERTISE */
 
 .skills {
     display: grid;
@@ -188,7 +238,8 @@ section { padding: 80px 0; }
     padding: 28px;
     border: 1px solid var(--border);
     border-radius: 12px;
-    transition: .2s;
+    background: white;
+    transition: .25s;
 }
 
 .skill-card:hover,
@@ -219,9 +270,15 @@ section { padding: 80px 0; }
     font-size: 14px;
 }
 
-.skill-card li { margin-bottom: 5px; }
+.skill-card li {
+    margin-bottom: 5px;
+}
 
-.tech-section { background: var(--light); }
+/* TECHNOLOGIES */
+
+.tech-section {
+    background: var(--light);
+}
 
 .tech-list {
     display: flex;
@@ -237,7 +294,10 @@ section { padding: 80px 0; }
     padding: 10px 18px;
     font-size: 14px;
     font-weight: 600;
+    color: var(--text);
 }
+
+/* SERVICES */
 
 .services {
     display: grid;
@@ -249,16 +309,27 @@ section { padding: 80px 0; }
     border: 1px solid var(--border);
     padding: 24px;
     border-radius: 10px;
+    transition: .2s;
 }
 
-.service h3 { margin-bottom: 8px; }
+.service:hover {
+    border-color: var(--primary);
+}
+
+.service h3 {
+    margin-bottom: 8px;
+}
 
 .service p {
     color: var(--text);
     font-size: 14px;
 }
 
-.projects { background: var(--light); }
+/* PORTFOLIO */
+
+.projects {
+    background: var(--light);
+}
 
 .project-grid {
     display: grid;
@@ -271,13 +342,23 @@ section { padding: 80px 0; }
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 27px;
-    transition: .2s;
+    transition: .25s;
 }
 
 .project-number {
     color: var(--primary);
     font-size: 12px;
     font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.project-type {
+    display: inline-block;
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 4px 9px;
+    font-size: 11px;
+    border-radius: 5px;
     margin-bottom: 12px;
 }
 
@@ -289,7 +370,7 @@ section { padding: 80px 0; }
 .project p {
     color: var(--text);
     font-size: 14px;
-    min-height: 70px;
+    min-height: 75px;
     margin-bottom: 18px;
 }
 
@@ -299,17 +380,11 @@ section { padding: 80px 0; }
     font-size: 14px;
 }
 
-.project a:hover { text-decoration: underline; }
-
-.project-type {
-    display: inline-block;
-    color: #1d4ed8;
-    background: #eff6ff;
-    padding: 4px 9px;
-    font-size: 11px;
-    border-radius: 5px;
-    margin-bottom: 12px;
+.project a:hover {
+    text-decoration: underline;
 }
+
+/* CONTACT */
 
 .cta {
     background: var(--dark);
@@ -335,9 +410,15 @@ section { padding: 80px 0; }
 .contact-details a {
     display: block;
     color: #bfdbfe;
-    margin: 8px 0;
+    margin: 10px 0;
     font-size: 16px;
 }
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
 
 footer {
     text-align: center;
@@ -347,8 +428,11 @@ footer {
     border-top: 1px solid var(--border);
 }
 
+/* RESPONSIVE */
+
 @media(max-width: 900px) {
-    .skills, .project-grid {
+    .skills,
+    .project-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -365,21 +449,47 @@ footer {
         gap: 14px;
     }
 
+    .hero {
+        padding: 70px 0;
+    }
+
     .stats {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .hero { padding: 70px 0; }
-
-    section { padding: 60px 0; }
-}
-
-@media(max-width: 550px) {
-    .skills, .project-grid, .services, .stats {
+    .services {
         grid-template-columns: 1fr;
     }
 
-    h1 { font-size: 38px; }
+    section {
+        padding: 60px 0;
+    }
+}
+
+@media(max-width: 550px) {
+    .skills,
+    .project-grid,
+    .services,
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .heading h2 {
+        font-size: 29px;
+    }
+
+    .cta h2 {
+        font-size: 30px;
+    }
+
+    .contact-details a {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
 }
 </style>
 </head>
@@ -387,9 +497,13 @@ footer {
 <body>
 
 <!-- HEADER -->
+
 <header>
 <div class="container nav">
-    <div class="logo">Raju<span>.</span></div>
+
+    <div class="logo">
+        Raju<span>.</span>
+    </div>
 
     <nav class="nav-links">
         <a href="#about">About</a>
@@ -398,16 +512,22 @@ footer {
         <a href="#portfolio">Portfolio</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </div>
 </header>
 
 
-<!-- HERO -->
+<!-- HERO SECTION -->
+
 <section class="hero">
+
 <div class="container">
+
     <div class="hero-content">
 
-        <span class="tag">15+ Years Professional Experience</span>
+        <span class="tag">
+            15+ Years of Professional Experience
+        </span>
 
         <h1>
             Full Stack Developer &
@@ -416,22 +536,32 @@ footer {
 
         <p>
             Hi, I'm Raju Kumar Gupta. I specialize in WHMCS,
-            Laravel, PHP, Flutter, AWS, Google Cloud Platform
-            and Linux Server Administration.
-            I build scalable web applications, mobile apps
-            and manage reliable cloud infrastructure.
+            Laravel, PHP, Flutter, Chrome Extension Development,
+            AWS, Google Cloud Platform and Linux Server Management.
+
+            I build scalable web applications, mobile apps,
+            browser extensions and manage reliable cloud infrastructure.
         </p>
 
-        <a href="#portfolio" class="btn">View Portfolio</a>
-        <a href="#contact" class="btn btn-outline">Hire Me</a>
+        <a href="#portfolio" class="btn">
+            View My Portfolio
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+            Hire Me
+        </a>
 
     </div>
+
 </div>
+
 </section>
 
 
-<!-- STATS -->
+<!-- STATISTICS -->
+
 <div class="container">
+
 <div class="stats">
 
     <div class="stat">
@@ -440,26 +570,29 @@ footer {
     </div>
 
     <div class="stat">
-        <h3>6</h3>
+        <h3>7</h3>
         <p>Core Expertise Areas</p>
     </div>
 
     <div class="stat">
-        <h3>7+</h3>
+        <h3>8+</h3>
         <p>Portfolio References</p>
     </div>
 
     <div class="stat">
-        <h3>Cloud</h3>
-        <p>Infrastructure & DevOps</p>
+        <h3>360°</h3>
+        <p>Development & Infrastructure</p>
     </div>
 
 </div>
+
 </div>
 
 
 <!-- ABOUT -->
+
 <section class="about" id="about">
+
 <div class="container">
 
     <div class="heading">
@@ -472,36 +605,41 @@ footer {
         <p>
             I am a Full-Stack Developer with more than 15 years
             of experience in software development, web applications,
-            mobile development and infrastructure management.
+            mobile application development and infrastructure management.
         </p>
 
         <p>
-            My core expertise includes WHMCS customization and
-            module development, Laravel applications, PHP backend
-            development, Flutter Android and iOS applications,
-            AWS and Google Cloud infrastructure.
+            My expertise includes WHMCS customization and module
+            development, Laravel applications, PHP backend development,
+            Flutter Android and iOS applications, and Chrome extension
+            development.
         </p>
 
         <p>
-            I also manage Linux servers, configure Apache and Nginx,
-            optimize databases, handle server migrations,
-            configure firewalls, SSL, VPN networking and
-            production environments.
+            I also manage AWS and Google Cloud infrastructure,
+            Linux servers, Apache, Nginx, database systems,
+            server security, networking, SSL, VPN and production
+            environments.
         </p>
 
         <p>
             I can manage the complete project lifecycle,
-            from development and API integration to cloud deployment,
-            server administration, monitoring and maintenance.
+            from architecture and development to API integrations,
+            deployment, server administration, monitoring
+            and ongoing maintenance.
         </p>
 
     </div>
+
 </div>
+
 </section>
 
 
-<!-- EXPERTISE -->
+<!-- TECHNICAL EXPERTISE -->
+
 <section id="expertise">
+
 <div class="container">
 
     <div class="heading">
@@ -511,11 +649,20 @@ footer {
 
     <div class="skills">
 
+
         <!-- WHMCS -->
+
         <div class="skill-card">
+
             <div class="skill-icon">⚙️</div>
+
             <h3>WHMCS Development</h3>
-            <p>Hosting automation, billing systems and WHMCS customization.</p>
+
+            <p>
+                Hosting automation, billing systems
+                and WHMCS customization.
+            </p>
+
             <ul>
                 <li>Custom WHMCS Modules</li>
                 <li>Payment Gateway Integration</li>
@@ -526,13 +673,22 @@ footer {
                 <li>Client Area Customization</li>
                 <li>WHMCS Troubleshooting</li>
             </ul>
+
         </div>
 
+
         <!-- LARAVEL -->
+
         <div class="skill-card">
+
             <div class="skill-icon">🚀</div>
+
             <h3>Laravel & PHP Development</h3>
-            <p>Custom web applications and scalable backend systems.</p>
+
+            <p>
+                Custom web applications and scalable backend systems.
+            </p>
+
             <ul>
                 <li>Laravel Development</li>
                 <li>Custom PHP Applications</li>
@@ -543,13 +699,22 @@ footer {
                 <li>Admin Dashboards</li>
                 <li>Third-Party Integrations</li>
             </ul>
+
         </div>
 
+
         <!-- FLUTTER -->
+
         <div class="skill-card">
+
             <div class="skill-icon">📱</div>
+
             <h3>Flutter Development</h3>
-            <p>Cross-platform mobile apps for Android and iOS.</p>
+
+            <p>
+                Cross-platform mobile applications for Android and iOS.
+            </p>
+
             <ul>
                 <li>Android & iOS Applications</li>
                 <li>Flutter & Dart</li>
@@ -560,13 +725,49 @@ footer {
                 <li>Push Notifications</li>
                 <li>App Deployment</li>
             </ul>
+
         </div>
 
-        <!-- AWS -->
+
+        <!-- CHROME EXTENSION -->
+
         <div class="skill-card">
+
+            <div class="skill-icon">🧩</div>
+
+            <h3>Chrome Extension Development</h3>
+
+            <p>
+                Custom browser extensions, productivity tools
+                and browser automation solutions.
+            </p>
+
+            <ul>
+                <li>Chrome Extension Development</li>
+                <li>Manifest V3</li>
+                <li>JavaScript & Browser APIs</li>
+                <li>Content Scripts</li>
+                <li>Background Service Workers</li>
+                <li>Chrome Storage API</li>
+                <li>REST API Integration</li>
+                <li>Chrome Web Store Publishing</li>
+            </ul>
+
+        </div>
+
+
+        <!-- AWS -->
+
+        <div class="skill-card">
+
             <div class="skill-icon">☁️</div>
+
             <h3>AWS Cloud Management</h3>
-            <p>Cloud infrastructure deployment and administration.</p>
+
+            <p>
+                Cloud infrastructure deployment and administration.
+            </p>
+
             <ul>
                 <li>AWS EC2 Management</li>
                 <li>Cloud Infrastructure Setup</li>
@@ -577,13 +778,22 @@ footer {
                 <li>Server Monitoring</li>
                 <li>Infrastructure Optimization</li>
             </ul>
+
         </div>
 
+
         <!-- GCP -->
+
         <div class="skill-card">
+
             <div class="skill-icon">🌐</div>
+
             <h3>Google Cloud Platform (GCP)</h3>
-            <p>Google Cloud infrastructure and virtual server management.</p>
+
+            <p>
+                Google Cloud infrastructure and virtual server management.
+            </p>
+
             <ul>
                 <li>Google Compute Engine</li>
                 <li>Cloud VM Management</li>
@@ -594,13 +804,22 @@ footer {
                 <li>Backup & Monitoring</li>
                 <li>Cloud Infrastructure Management</li>
             </ul>
+
         </div>
 
+
         <!-- LINUX -->
+
         <div class="skill-card">
+
             <div class="skill-icon">🐧</div>
+
             <h3>Linux Server Administration</h3>
-            <p>Server administration, security and production troubleshooting.</p>
+
+            <p>
+                Linux server administration, security and troubleshooting.
+            </p>
+
             <ul>
                 <li>Ubuntu & Linux Administration</li>
                 <li>Apache & Nginx</li>
@@ -612,13 +831,22 @@ footer {
                 <li>Backup & Disaster Recovery</li>
                 <li>Server Performance Optimization</li>
             </ul>
+
         </div>
 
+
         <!-- DEVOPS -->
+
         <div class="skill-card">
+
             <div class="skill-icon">🖥️</div>
+
             <h3>DevOps & Virtualization</h3>
-            <p>Infrastructure deployment, automation and maintenance.</p>
+
+            <p>
+                Infrastructure deployment, automation and maintenance.
+            </p>
+
             <ul>
                 <li>Server Migration</li>
                 <li>Docker</li>
@@ -629,15 +857,20 @@ footer {
                 <li>Hetzner & DigitalOcean</li>
                 <li>Server Monitoring</li>
             </ul>
+
         </div>
 
     </div>
+
 </div>
+
 </section>
 
 
 <!-- TECHNOLOGIES -->
+
 <section class="tech-section">
+
 <div class="container">
 
     <div class="heading">
@@ -646,6 +879,7 @@ footer {
     </div>
 
     <div class="tech-list">
+
         <span class="tech-item">WHMCS</span>
         <span class="tech-item">PHP</span>
         <span class="tech-item">Laravel</span>
@@ -653,6 +887,10 @@ footer {
         <span class="tech-item">Dart</span>
         <span class="tech-item">MySQL</span>
         <span class="tech-item">MariaDB</span>
+        <span class="tech-item">JavaScript</span>
+        <span class="tech-item">Chrome Extensions</span>
+        <span class="tech-item">Manifest V3</span>
+        <span class="tech-item">Chrome APIs</span>
         <span class="tech-item">AWS</span>
         <span class="tech-item">Google Cloud</span>
         <span class="tech-item">Ubuntu</span>
@@ -669,19 +907,23 @@ footer {
         <span class="tech-item">Cloudflare</span>
         <span class="tech-item">DigitalOcean</span>
         <span class="tech-item">Hetzner</span>
+
     </div>
 
 </div>
+
 </section>
 
 
 <!-- SERVICES -->
+
 <section id="services">
+
 <div class="container">
 
     <div class="heading">
         <h2>Professional Services</h2>
-        <p>Complete solutions for businesses and technology companies.</p>
+        <p>Complete development and infrastructure solutions.</p>
     </div>
 
     <div class="services">
@@ -697,16 +939,24 @@ footer {
         <div class="service">
             <h3>Laravel & PHP Applications</h3>
             <p>
-                Custom web applications, APIs, SaaS platforms,
-                admin dashboards and business management systems.
+                Custom web applications, REST APIs,
+                SaaS platforms, dashboards and business systems.
             </p>
         </div>
 
         <div class="service">
             <h3>Flutter Mobile Applications</h3>
             <p>
-                Android and iOS app development, API integration,
+                Android and iOS development, API integration,
                 payment systems and application maintenance.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Chrome Extension Development</h3>
+            <p>
+                Custom Chrome extensions, Manifest V3,
+                browser APIs, automation and Web Store publishing.
             </p>
         </div>
 
@@ -722,7 +972,7 @@ footer {
             <h3>Linux Server Management</h3>
             <p>
                 Ubuntu administration, Apache, Nginx, SSL,
-                firewalls, VPN, databases and performance optimization.
+                firewall, VPN, databases and performance optimization.
             </p>
         </div>
 
@@ -735,146 +985,247 @@ footer {
             </p>
         </div>
 
+        <div class="service">
+            <h3>API & Third-Party Integrations</h3>
+            <p>
+                Payment gateways, external APIs,
+                automation and system integrations.
+            </p>
+        </div>
+
     </div>
+
 </div>
-    <!-- CHROME EXTENSION DEVELOPMENT -->
-<div class="skill-card">
-    <div class="skill-icon">🧩</div>
-    <h3>Chrome Extension Development</h3>
-    <p>
-        Custom browser extensions to improve productivity,
-        automate workflows and extend browser functionality.
-    </p>
-    <ul>
-        <li>Chrome Extension Development</li>
-        <li>Manifest V3</li>
-        <li>JavaScript & Browser APIs</li>
-        <li>Content Scripts & Background Workers</li>
-        <li>Chrome Storage API</li>
-        <li>REST API Integration</li>
-        <li>Browser Automation</li>
-        <li>Chrome Web Store Publishing</li>
-    </ul>
-</div>
+
 </section>
 
 
 <!-- PORTFOLIO -->
+
 <section class="projects" id="portfolio">
+
 <div class="container">
 
     <div class="heading">
         <h2>My Portfolio</h2>
-        <p>Selected websites and live project references.</p>
+        <p>Selected websites, applications and live project references.</p>
     </div>
 
     <div class="project-grid">
 
+
+        <!-- PROJECT 01 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 01</div>
+
             <span class="project-type">WHMCS Development</span>
+
             <h3>WHMCS Ninja</h3>
+
             <p>
                 WHMCS development and customization reference
                 for hosting automation and modules.
             </p>
-            <a href="https://whmcsninja.com/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://whmcsninja.com/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 02 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 02</div>
+
             <span class="project-type">WHMCS Live Installation</span>
+
             <h3>Jetnet Client Portal</h3>
+
             <p>
                 Live WHMCS client portal reference for hosting
                 services, customer billing and account management.
             </p>
-            <a href="https://cp1.jetnet.ch/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://cp1.jetnet.ch/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Client Portal →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 03 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 03</div>
+
             <span class="project-type">Web Platform</span>
+
             <h3>QrOwner</h3>
+
             <p>
                 QR-based digital solution and online
-                platform reference.
+                platform project reference.
             </p>
-            <a href="https://qrowner.in/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://qrowner.in/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 04 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 04</div>
+
             <span class="project-type">Web Application</span>
+
             <h3>ScanMyCafe</h3>
+
             <p>
                 Digital cafe solution and QR-based
                 customer experience platform.
             </p>
-            <a href="https://scanmycafe.com/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://scanmycafe.com/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 05 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 05</div>
+
             <span class="project-type">Web Platform</span>
+
             <h3>OpenSetu</h3>
+
             <p>
                 Web development project and online
                 platform reference.
             </p>
-            <a href="http://www.opensetu.in/" target="_blank" rel="noopener noreferrer">
+
+            <a href="http://www.opensetu.in/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 06 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 06</div>
+
             <span class="project-type">Streaming Platform</span>
+
             <h3>Jetstream Live</h3>
+
             <p>
                 Live streaming and digital entertainment
-                platform reference.
+                platform project reference.
             </p>
-            <a href="https://jetstreamlive.tv/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://jetstreamlive.tv/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 07 -->
+
         <div class="project">
+
             <div class="project-number">PROJECT 07</div>
+
             <span class="project-type">Mobile & Digital Platform</span>
+
             <h3>JeteSIM</h3>
+
             <p>
                 eSIM-related digital product and mobile
                 application platform reference.
             </p>
-            <a href="https://jetesim.app/" target="_blank" rel="noopener noreferrer">
+
+            <a href="https://jetesim.app/"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit Website →
             </a>
+
         </div>
 
+
+        <!-- PROJECT 08 -->
+
+        <div class="project">
+
+            <div class="project-number">PROJECT 08</div>
+
+            <span class="project-type">Chrome Extension</span>
+
+            <h3>Recall</h3>
+
+            <p>
+                Chrome browser extension designed to provide
+                additional browser functionality and productivity features.
+            </p>
+
+            <a href="https://chromewebstore.google.com/detail/recall/gflnkinoopnbjobcilfbhfknloippcgp"
+               target="_blank"
+               rel="noopener noreferrer">
+                View on Chrome Web Store →
+            </a>
+
+        </div>
+
+
     </div>
+
 </div>
+
 </section>
 
 
 <!-- CONTACT -->
+
 <section class="cta" id="contact">
+
 <div class="container">
 
     <h2>Let's Build Something Great</h2>
 
     <p>
         Looking for an experienced developer for WHMCS,
-        Laravel, Flutter, AWS, GCP or Linux server management?
+        Laravel, Flutter, Chrome Extensions, AWS, GCP
+        or Linux Server Management?
+
         Let's discuss your project.
     </p>
 
@@ -886,24 +1237,30 @@ footer {
 
     </div>
 
-    <a href="mailto:rajukumarguptagupta@gmail.com" class="btn">
+    <a href="mailto:rajukumarguptagupta@gmail.com"
+       class="btn">
         Contact Me
     </a>
 
 </div>
+
 </section>
 
 
 <!-- FOOTER -->
+
 <footer>
+
     <p>
-        © <span id="year"></span> Raju Kumar Gupta.
-        All Rights Reserved.
+        © <span id="year"></span>
+        Raju Kumar Gupta. All Rights Reserved.
     </p>
 
     <p>
-        WHMCS | Laravel | Flutter | AWS | GCP | Linux | DevOps
+        WHMCS | Laravel | Flutter | Chrome Extensions |
+        AWS | GCP | Linux | DevOps
     </p>
+
 </footer>
 
 
