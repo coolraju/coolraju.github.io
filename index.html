@@ -1,111 +1,686 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b12">
-  <meta name="description" content="Raju Gupta — Full Stack Developer with 15+ years of experience building SaaS platforms, web applications, APIs and mobile apps.">
-  <title>Raju Gupta — Full Stack Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional developer with 15+ years of experience in WHMCS, Laravel, PHP, Flutter and custom software development.">
+    <title>Professional Developer | WHMCS, Laravel & Flutter</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --dark: #111827;
+            --text: #4b5563;
+            --light: #f8fafc;
+            --border: #e5e7eb;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--dark);
+            background: #fff;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        header {
+            padding: 22px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav a {
+            color: var(--text);
+            font-size: 14px;
+            margin-left: 24px;
+        }
+
+        .hero {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #eff6ff, #ffffff);
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 7px 14px;
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.15;
+            margin-bottom: 24px;
+        }
+
+        h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            color: var(--text);
+            font-size: 18px;
+            max-width: 720px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background: var(--primary);
+            color: white;
+            border-radius: 7px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--dark);
+            border: 1px solid var(--border);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: var(--text);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: -40px;
+            position: relative;
+        }
+
+        .stat {
+            padding: 25px;
+            text-align: center;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,.04);
+        }
+
+        .stat h3 {
+            color: var(--primary);
+            font-size: 32px;
+        }
+
+        .stat p {
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .about {
+            background: var(--light);
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: var(--text);
+            margin-bottom: 16px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .skill-card {
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: .2s;
+        }
+
+        .skill-card:hover,
+        .project:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,.07);
+        }
+
+        .skill-card .icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h3 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card ul {
+            padding-left: 19px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .projects {
+            background: var(--light);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .project {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 27px;
+            transition: .2s;
+        }
+
+        .project-number {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .project h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: var(--text);
+            font-size: 14px;
+            min-height: 65px;
+            margin-bottom: 18px;
+        }
+
+        .project a {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .service {
+            border: 1px solid var(--border);
+            padding: 24px;
+            border-radius: 10px;
+        }
+
+        .service h3 {
+            margin-bottom: 8px;
+        }
+
+        .service p {
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .cta {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #cbd5e1;
+            margin-bottom: 28px;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: var(--text);
+            font-size: 13px;
+        }
+
+        @media(max-width: 768px) {
+            .nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav a {
+                margin: 0 7px;
+            }
+
+            .hero {
+                padding: 65px 0;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .skills,
+            .project-grid,
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+        }
+
+        @media(max-width: 400px) {
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="nav-wrap">
-    <nav class="nav container">
-      <a class="brand" href="#home"><span class="brand-mark">R</span><span>RAJU<span class="muted">.DEV</span></span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</div>
-        <h1>Building digital<br><span class="gradient-text">products that work.</span></h1>
-        <p class="hero-lead">I'm Raju Gupta — a full stack developer with <strong>15+ years of experience</strong> turning complex ideas into reliable web platforms, SaaS products and mobile applications.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
-          <a class="button button-quiet" href="#contact">Get in touch <span>↗</span></a>
+<header>
+    <div class="container nav">
+        <div class="logo">Developer<span>.</span></div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Expertise</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="tag">15+ Years of Development Experience</span>
+
+            <h1>
+                Building Powerful
+                <span>Web & Mobile</span>
+                Solutions
+            </h1>
+
+            <p>
+                Experienced Full-Stack Developer specializing in
+                WHMCS, Laravel, PHP, Flutter and custom software
+                development. I build scalable, secure and reliable
+                digital solutions for businesses.
+            </p>
+
+            <a href="#portfolio" class="btn">View My Portfolio</a>
+            <a href="#contact" class="btn btn-outline">Let's Discuss</a>
+
         </div>
-        <div class="hero-meta"><span>FULL STACK DEVELOPMENT</span><i></i><span>SAAS · APIS · MOBILE</span></div>
-      </div>
-      <div class="hero-visual" aria-label="Abstract code illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="code-card">
-          <div class="code-top"><span></span><span></span><span></span><small>building_the_future.php</small></div>
-          <div class="code-body">
-            <p><b>01</b> <span class="purple">class</span> <span class="cyan">Developer</span> <span>{</span></p>
-            <p><b>02</b> &nbsp;public <span class="purple">function</span> <span class="yellow">build</span>() {</p>
-            <p><b>03</b> &nbsp;&nbsp;<span class="purple">return</span> [</p>
-            <p><b>04</b> &nbsp;&nbsp;&nbsp;<span class="green">'ideas'</span> <span>=></span> <span class="green">'products'</span>,</p>
-            <p><b>05</b> &nbsp;&nbsp;&nbsp;<span class="green">'quality'</span> <span>=></span> <span class="green">'always'</span>,</p>
-            <p><b>06</b> &nbsp;&nbsp;&nbsp;<span class="green">'experience'</span> <span>=></span> <span class="orange">'15+ years'</span></p>
-            <p><b>07</b> &nbsp;&nbsp;];</p><p><b>08</b> &nbsp;}</p><p><b>09</b> }</p>
-          </div>
-          <div class="code-footer"><span class="status-dot"></span> SYSTEMS ONLINE <span>●●●</span></div>
+    </div>
+</section>
+
+<!-- Statistics -->
+<div class="container">
+    <div class="stats">
+
+        <div class="stat">
+            <h3>15+</h3>
+            <p>Years Experience</p>
         </div>
-        <div class="floating-chip chip-top">15+ <small>YEARS EXPERIENCE</small></div>
-        <div class="floating-chip chip-bottom"><span>✳</span> From concept to production</div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
 
-    <section class="section container" id="about">
-      <div class="section-kicker">01 / ABOUT</div>
-      <div class="about-grid">
-        <h2>Experience meets<br><span class="muted-heading">practical thinking.</span></h2>
-        <div class="about-copy">
-          <p class="large-copy">I help businesses design, build and improve software that solves real problems.</p>
-          <p>With more than 15 years in software development, I work across backend engineering, frontend experiences, APIs, infrastructure and mobile applications. I care about clean architecture, performance, maintainability and getting the details right.</p>
-          <div class="stat-row">
-            <div><strong>15+</strong><span>Years building software</span></div>
-            <div><strong>End-to-end</strong><span>Product development</span></div>
-            <div><strong>API-first</strong><span>Connected systems</span></div>
-          </div>
+        <div class="stat">
+            <h3>3</h3>
+            <p>Core Technologies</p>
         </div>
-      </div>
-    </section>
 
-    <section class="section container" id="expertise">
-      <div class="section-heading"><div><div class="section-kicker">02 / EXPERTISE</div><h2>What I bring <span class="muted-heading">to the table.</span></h2></div><p>From a solid backend to a polished product experience, I can help across the stack.</p></div>
-      <div class="expertise-grid">
-        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Backend & SaaS</h3><p>Scalable application architecture, business logic, authentication, billing workflows and multi-service integrations.</p><div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST APIs</span></div></article>
-        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">◈</div><h3>Frontend & Web</h3><p>Responsive interfaces and practical user experiences that connect cleanly with backend systems.</p><div class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>React</span><span>Web apps</span></div></article>
-        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">▣</div><h3>Mobile Applications</h3><p>Cross-platform mobile applications, integrations and production-focused app delivery.</p><div class="tags"><span>Flutter</span><span>React Native</span><span>SQLite</span><span>Firebase</span></div></article>
-        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">⌁</div><h3>Infrastructure & APIs</h3><p>Deployment, server configuration, integrations, troubleshooting and performance improvements.</p><div class="tags"><span>Linux</span><span>Apache</span><span>Nginx</span><span>DevOps</span></div></article>
-      </div>
-    </section>
-
-    <section class="section container" id="work">
-      <div class="section-heading"><div><div class="section-kicker">03 / SELECTED WORK</div><h2>Things I've <span class="muted-heading">been building.</span></h2></div><p>A few projects and product areas that reflect the kind of problems I enjoy solving.</p></div>
-      <div class="project-list">
-        <article class="project-card"><div class="project-index">01</div><div class="project-main"><div class="project-type">MOBILE APP · PERSONAL FINANCE</div><h3>Munim</h3><p>An expense-tracking app concept focused on helping people understand their spending, including transaction capture and local data management.</p><div class="tags"><span>Flutter</span><span>SQLite</span><span>Firebase</span></div></div><div class="project-arrow">↗</div></article>
-        <article class="project-card"><div class="project-index">02</div><div class="project-main"><div class="project-type">DEVELOPER TOOLING · OPEN SOURCE</div><h3>SentinelGo</h3><p>A software project exploring a practical approach to monitoring and operational visibility. See the source code and project details on GitHub.</p><div class="tags"><span>GitHub</span><span>Developer tools</span></div><a class="text-link" href="https://github.com/coolraju/sentinelgo" target="_blank" rel="noreferrer">View on GitHub ↗</a></div><div class="project-arrow">↗</div></article>
-        <article class="project-card"><div class="project-index">03</div><div class="project-main"><div class="project-type">WEB PLATFORMS · SAAS</div><h3>Business & SaaS platforms</h3><p>Custom web applications, billing workflows, hosting operations, API integrations and backend systems built around real business requirements.</p><div class="tags"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Integrations</span></div></div><div class="project-arrow">↗</div></article>
-      </div>
-      <p class="project-note">Project descriptions are concise portfolio summaries. Add public demos, screenshots and verified outcomes before presenting them as case studies.</p>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <div class="section-kicker">04 / CONTACT</div>
-        <h2>Have an idea?<br><span class="gradient-text">Let's make it real.</span></h2>
-        <p>I'm open to interesting SaaS, full-stack and product engineering projects. Tell me what you're working on.</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="https://github.com/coolraju" target="_blank" rel="noreferrer">GitHub profile ↗</a>
-          <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">Add LinkedIn URL ↗</a>
+        <div class="stat">
+            <h3>6+</h3>
+            <p>Portfolio References</p>
         </div>
-        <div class="contact-hint">Replace the LinkedIn link with your personal profile URL before publishing.</div>
-      </div>
-    </section>
-  </main>
-  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">R</span><span>RAJU<span class="muted">.DEV</span></span></a><span>© <span id="year"></span> Raju Gupta. Built with care.</span><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
+
+        <div class="stat">
+            <h3>Full</h3>
+            <p>Development Lifecycle</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="section-heading">
+            <h2>About Me</h2>
+            <p>Experienced developer focused on business solutions.</p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                I am a Full-Stack Developer with more than 15 years
+                of experience in web development, backend engineering,
+                mobile application development and software solutions.
+            </p>
+
+            <p>
+                My experience includes developing and customizing
+                WHMCS platforms, building Laravel applications,
+                creating REST APIs and developing cross-platform
+                mobile applications using Flutter.
+            </p>
+
+            <p>
+                I focus on clean code, application security,
+                performance optimization, scalable architecture
+                and long-term maintainability.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Expertise -->
+<section id="skills">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Technical Expertise</h2>
+            <p>Core technologies and development capabilities.</p>
+        </div>
+
+        <div class="skills">
+
+            <div class="skill-card">
+                <div class="icon">⚙️</div>
+                <h3>WHMCS Development</h3>
+                <p>
+                    WHMCS customization, automation and
+                    hosting business solutions.
+                </p>
+                <ul>
+                    <li>Custom WHMCS Modules</li>
+                    <li>Payment Gateway Integration</li>
+                    <li>Server Provisioning Modules</li>
+                    <li>WHMCS Hooks & API</li>
+                    <li>Automation & Customization</li>
+                    <li>Troubleshooting & Optimization</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🚀</div>
+                <h3>Laravel Development</h3>
+                <p>
+                    Custom web applications and powerful
+                    backend solutions.
+                </p>
+                <ul>
+                    <li>Laravel Applications</li>
+                    <li>REST API Development</li>
+                    <li>Admin Dashboards</li>
+                    <li>Database Optimization</li>
+                    <li>Authentication & Security</li>
+                    <li>Third-Party Integrations</li>
+                </ul>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📱</div>
+                <h3>Flutter Development</h3>
+                <p>
+                    Modern cross-platform mobile applications
+                    for Android and iOS.
+                </p>
+                <ul>
+                    <li>Android & iOS Applications</li>
+                    <li>REST API Integration</li>
+                    <li>Payment Integration</li>
+                    <li>Authentication Systems</li>
+                    <li>SQLite & Local Storage</li>
+                    <li>Firebase Integration</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Additional Services -->
+<section>
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>What I Can Build</h2>
+            <p>End-to-end software development services.</p>
+        </div>
+
+        <div class="services">
+
+            <div class="service">
+                <h3>PHP & MySQL Development</h3>
+                <p>
+                    Custom PHP applications, database architecture,
+                    query optimization and backend development.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>Hosting & Billing Systems</h3>
+                <p>
+                    Hosting automation, WHMCS integrations,
+                    server provisioning and billing solutions.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>SaaS & Business Applications</h3>
+                <p>
+                    Custom SaaS platforms, business dashboards,
+                    subscription systems and management software.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>API & Third-Party Integrations</h3>
+                <p>
+                    Payment gateways, external APIs,
+                    automation and system integrations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section class="projects" id="portfolio">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>My Portfolio</h2>
+            <p>Selected projects and development references.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project">
+                <div class="project-number">PROJECT 01</div>
+                <h3>WHMCS Ninja</h3>
+                <p>
+                    WHMCS development and customization portfolio
+                    reference for hosting automation and modules.
+                </p>
+                <a href="https://whmcsninja.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-number">PROJECT 02</div>
+                <h3>QrOwner</h3>
+                <p>
+                    Web-based QR solution and digital platform
+                    reference.
+                </p>
+                <a href="https://qrowner.in/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-number">PROJECT 03</div>
+                <h3>ScanMyCafe</h3>
+                <p>
+                    Digital cafe solution and QR-based
+                    customer experience platform.
+                </p>
+                <a href="https://scanmycafe.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-number">PROJECT 04</div>
+                <h3>OpenSetu</h3>
+                <p>
+                    Web development project and online
+                    platform reference.
+                </p>
+                <a href="http://www.opensetu.in/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-number">PROJECT 05</div>
+                <h3>Jetstream Live</h3>
+                <p>
+                    Live streaming and digital entertainment
+                    platform reference.
+                </p>
+                <a href="https://jetstreamlive.tv/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project">
+                <div class="project-number">PROJECT 06</div>
+                <h3>JeteSIM</h3>
+                <p>
+                    eSIM-related digital product and mobile
+                    application platform reference.
+                </p>
+                <a href="https://jetesim.app/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="cta" id="contact">
+    <div class="container">
+
+        <h2>Have a Project in Mind?</h2>
+
+        <p>
+            Let's discuss your requirements and build
+            something reliable, scalable and powerful.
+        </p>
+
+        <!-- Replace with your actual email -->
+        <a href="mailto:rajukumarguptagupta@gmail.com" class="btn">
+            Contact Me
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    <p>
+        © <span id="year"></span> Professional Developer.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
 </body>
 </html>
