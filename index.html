@@ -2,1108 +2,895 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Raju Kumar Gupta - Full Stack Developer with 15+ years of experience in WHMCS, Laravel, Flutter, AWS, Linux Server Management and PHP development.">
-
-    <meta name="keywords" content="WHMCS Developer, Laravel Developer, Flutter Developer, AWS Server Management, Linux Administrator, PHP Developer">
-
-    <meta name="author" content="Raju Kumar Gupta">
-
-    <title>Raju Kumar Gupta | WHMCS, Laravel, Flutter & AWS Developer</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --dark: #111827;
-            --text: #4b5563;
-            --light: #f8fafc;
-            --border: #e5e7eb;
-            --white: #ffffff;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            color: var(--dark);
-            background: var(--white);
-            line-height: 1.7;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .container {
-            max-width: 1150px;
-            margin: auto;
-            padding: 0 24px;
-        }
-
-        /* Header */
-
-        header {
-            padding: 20px 0;
-            border-bottom: 1px solid var(--border);
-            background: #fff;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        .nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 23px;
-            font-weight: 800;
-        }
-
-        .logo span {
-            color: var(--primary);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 28px;
-        }
-
-        .nav-links a {
-            color: var(--text);
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-
-        /* Hero */
-
-        .hero {
-            padding: 110px 0 100px;
-            background: linear-gradient(135deg, #eff6ff, #ffffff);
-        }
-
-        .hero-content {
-            max-width: 850px;
-        }
-
-        .tag {
-            display: inline-block;
-            padding: 7px 15px;
-            background: #dbeafe;
-            color: #1d4ed8;
-            border-radius: 30px;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 22px;
-        }
-
-        h1 {
-            font-size: clamp(36px, 6vw, 60px);
-            line-height: 1.15;
-            margin-bottom: 24px;
-            letter-spacing: -1.5px;
-        }
-
-        h1 span {
-            color: var(--primary);
-        }
-
-        .hero p {
-            color: var(--text);
-            font-size: 18px;
-            max-width: 760px;
-            margin-bottom: 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 13px 25px;
-            background: var(--primary);
-            color: white;
-            border-radius: 7px;
-            font-weight: bold;
-            transition: .2s;
-        }
-
-        .btn:hover {
-            background: var(--primary-dark);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            background: transparent;
-            color: var(--dark);
-            border: 1px solid var(--border);
-        }
-
-        .btn-outline:hover {
-            background: #eff6ff;
-            color: var(--primary);
-        }
-
-        /* Statistics */
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            margin-top: -40px;
-            position: relative;
-        }
-
-        .stat {
-            padding: 25px;
-            text-align: center;
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            box-shadow: 0 8px 25px rgba(0,0,0,.04);
-        }
-
-        .stat h3 {
-            color: var(--primary);
-            font-size: 32px;
-        }
-
-        .stat p {
-            color: var(--text);
-            font-size: 14px;
-        }
-
-        /* Common Sections */
-
-        section {
-            padding: 85px 0;
-        }
-
-        .section-heading {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .section-heading h2 {
-            font-size: 35px;
-            margin-bottom: 10px;
-        }
-
-        .section-heading p {
-            color: var(--text);
-        }
-
-        /* About */
-
-        .about {
-            background: var(--light);
-        }
-
-        .about-content {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-        }
-
-        .about-content p {
-            color: var(--text);
-            margin-bottom: 16px;
-            font-size: 16px;
-        }
-
-        /* Skills */
-
-        .skills {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-        }
-
-        .skill-card {
-            padding: 30px;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            transition: .25s;
-            background: white;
-        }
-
-        .skill-card:hover,
-        .project:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 30px rgba(0,0,0,.07);
-        }
-
-        .skill-icon {
-            font-size: 35px;
-            margin-bottom: 15px;
-        }
-
-        .skill-card h3 {
-            font-size: 20px;
-            margin-bottom: 12px;
-        }
-
-        .skill-card p {
-            color: var(--text);
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
-
-        .skill-card ul {
-            padding-left: 19px;
-            color: var(--text);
-            font-size: 14px;
-        }
-
-        .skill-card li {
-            margin-bottom: 5px;
-        }
-
-        /* Technologies */
-
-        .tech-section {
-            background: var(--light);
-        }
-
-        .tech-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-        }
-
-        .tech-item {
-            padding: 10px 19px;
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 7px;
-            font-size: 14px;
-            font-weight: 600;
-            color: var(--text);
-        }
-
-        /* Services */
-
-        .services {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-        }
-
-        .service {
-            border: 1px solid var(--border);
-            padding: 25px;
-            border-radius: 10px;
-            transition: .2s;
-        }
-
-        .service:hover {
-            border-color: var(--primary);
-        }
-
-        .service h3 {
-            margin-bottom: 8px;
-            font-size: 19px;
-        }
-
-        .service p {
-            color: var(--text);
-            font-size: 14px;
-        }
-
-        /* Portfolio */
-
-        .projects {
-            background: var(--light);
-        }
-
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-        }
-
-        .project {
-            background: white;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 28px;
-            transition: .25s;
-        }
-
-        .project-number {
-            color: var(--primary);
-            font-size: 12px;
-            font-weight: bold;
-            margin-bottom: 12px;
-        }
-
-        .project h3 {
-            font-size: 21px;
-            margin-bottom: 10px;
-        }
-
-        .project p {
-            color: var(--text);
-            font-size: 14px;
-            min-height: 75px;
-            margin-bottom: 18px;
-        }
-
-        .project a {
-            color: var(--primary);
-            font-weight: bold;
-            font-size: 14px;
-        }
-
-        .project a:hover {
-            text-decoration: underline;
-        }
-
-        /* Contact */
-
-        .cta {
-            background: #111827;
-            color: white;
-            text-align: center;
-            padding: 90px 20px;
-        }
-
-        .cta h2 {
-            font-size: 38px;
-            margin-bottom: 15px;
-        }
-
-        .cta p {
-            color: #cbd5e1;
-            margin-bottom: 25px;
-        }
-
-        .email-link {
-            display: inline-block;
-            color: #bfdbfe;
-            margin-bottom: 28px;
-            font-size: 17px;
-        }
-
-        .email-link:hover {
-            text-decoration: underline;
-        }
-
-        /* Footer */
-
-        footer {
-            padding: 25px;
-            text-align: center;
-            color: var(--text);
-            font-size: 13px;
-            border-top: 1px solid var(--border);
-        }
-
-        /* Responsive */
-
-        @media(max-width: 900px) {
-            .skills,
-            .project-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media(max-width: 768px) {
-            .nav {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            .nav-links {
-                gap: 15px;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-
-            .hero {
-                padding: 70px 0;
-            }
-
-            .stats {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .services {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                padding: 60px 0;
-            }
-        }
-
-        @media(max-width: 550px) {
-            .skills,
-            .project-grid,
-            .stats {
-                grid-template-columns: 1fr;
-            }
-
-            h1 {
-                font-size: 38px;
-            }
-
-            .section-heading h2 {
-                font-size: 29px;
-            }
-
-            .cta h2 {
-                font-size: 30px;
-            }
-
-            .email-link {
-                font-size: 15px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Raju Kumar Gupta | Full Stack Developer & Cloud Engineer</title>
+
+<meta name="description" content="Raju Kumar Gupta - 15+ years experience in WHMCS, Laravel, Flutter, AWS, Google Cloud, Linux server management and DevOps.">
+
+<style>
+:root {
+    --primary: #2563eb;
+    --dark: #111827;
+    --text: #4b5563;
+    --light: #f8fafc;
+    --border: #e5e7eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.logo span { color: var(--primary); }
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--primary); }
+
+.hero {
+    padding: 105px 0;
+    background: linear-gradient(135deg, #eff6ff, #fff);
+}
+
+.hero-content { max-width: 850px; }
+
+.tag {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -1px;
+}
+
+h1 span { color: var(--primary); }
+
+.hero p {
+    color: var(--text);
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn:hover { background: #1d4ed8; }
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark);
+    border: 1px solid var(--border);
+}
+
+section { padding: 80px 0; }
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.heading p { color: var(--text); }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: -35px;
+    position: relative;
+}
+
+.stat {
+    text-align: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+}
+
+.stat h3 {
+    color: var(--primary);
+    font-size: 31px;
+}
+
+.stat p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.about { background: var(--light); }
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: var(--text);
+}
+
+.about-content p { margin-bottom: 15px; }
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: .2s;
+}
+
+.skill-card:hover,
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,.07);
+}
+
+.skill-icon {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.skill-card ul {
+    padding-left: 19px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.skill-card li { margin-bottom: 5px; }
+
+.tech-section { background: var(--light); }
+
+.tech-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tech-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.service {
+    border: 1px solid var(--border);
+    padding: 24px;
+    border-radius: 10px;
+}
+
+.service h3 { margin-bottom: 8px; }
+
+.service p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.projects { background: var(--light); }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 27px;
+    transition: .2s;
+}
+
+.project-number {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.project h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.project p {
+    color: var(--text);
+    font-size: 14px;
+    min-height: 70px;
+    margin-bottom: 18px;
+}
+
+.project a {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.project a:hover { text-decoration: underline; }
+
+.project-type {
+    display: inline-block;
+    color: #1d4ed8;
+    background: #eff6ff;
+    padding: 4px 9px;
+    font-size: 11px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.cta {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #cbd5e1;
+    margin-bottom: 18px;
+}
+
+.contact-details {
+    margin: 22px 0;
+}
+
+.contact-details a {
+    display: block;
+    color: #bfdbfe;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--text);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+}
+
+@media(max-width: 900px) {
+    .skills, .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero { padding: 70px 0; }
+
+    section { padding: 60px 0; }
+}
+
+@media(max-width: 550px) {
+    .skills, .project-grid, .services, .stats {
+        grid-template-columns: 1fr;
+    }
+
+    h1 { font-size: 38px; }
+}
+</style>
 </head>
 
 <body>
 
 <!-- HEADER -->
 <header>
-    <div class="container nav">
+<div class="container nav">
+    <div class="logo">Raju<span>.</span></div>
 
-        <div class="logo">
-            Raju<span>.</span>
-        </div>
-
-        <nav class="nav-links">
-            <a href="#about">About</a>
-            <a href="#expertise">Expertise</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-    </div>
+    <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</div>
 </header>
 
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 <section class="hero">
+<div class="container">
+    <div class="hero-content">
 
-    <div class="container">
+        <span class="tag">15+ Years Professional Experience</span>
 
-        <div class="hero-content">
+        <h1>
+            Full Stack Developer &
+            <span>Cloud Infrastructure Specialist</span>
+        </h1>
 
-            <span class="tag">
-                15+ Years of Professional Experience
-            </span>
+        <p>
+            Hi, I'm Raju Kumar Gupta. I specialize in WHMCS,
+            Laravel, PHP, Flutter, AWS, Google Cloud Platform
+            and Linux Server Administration.
+            I build scalable web applications, mobile apps
+            and manage reliable cloud infrastructure.
+        </p>
 
-            <h1>
-                Building Powerful
-                <span>Web, Mobile & Cloud</span>
-                Solutions
-            </h1>
-
-            <p>
-                Hi, I'm Raju Kumar Gupta, a Full-Stack Developer
-                and Infrastructure Specialist with 15+ years of
-                experience in WHMCS, Laravel, PHP, Flutter,
-                AWS Cloud and Linux Server Management.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#portfolio" class="btn">
-                    View My Portfolio
-                </a>
-
-                <a href="#contact" class="btn btn-outline">
-                    Hire Me
-                </a>
-
-            </div>
-
-        </div>
+        <a href="#portfolio" class="btn">View Portfolio</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
 
     </div>
-
+</div>
 </section>
 
 
-<!-- STATISTICS -->
+<!-- STATS -->
 <div class="container">
+<div class="stats">
 
-    <div class="stats">
+    <div class="stat">
+        <h3>15+</h3>
+        <p>Years Experience</p>
+    </div>
 
-        <div class="stat">
-            <h3>15+</h3>
-            <p>Years Experience</p>
-        </div>
+    <div class="stat">
+        <h3>6</h3>
+        <p>Core Expertise Areas</p>
+    </div>
 
-        <div class="stat">
-            <h3>5</h3>
-            <p>Core Expertise Areas</p>
-        </div>
+    <div class="stat">
+        <h3>7+</h3>
+        <p>Portfolio References</p>
+    </div>
 
-        <div class="stat">
-            <h3>6+</h3>
-            <p>Portfolio References</p>
-        </div>
-
-        <div class="stat">
-            <h3>360°</h3>
-            <p>Development & Infrastructure</p>
-        </div>
-
+    <div class="stat">
+        <h3>Cloud</h3>
+        <p>Infrastructure & DevOps</p>
     </div>
 
 </div>
+</div>
 
 
-<!-- ABOUT SECTION -->
+<!-- ABOUT -->
 <section class="about" id="about">
+<div class="container">
 
-    <div class="container">
-
-        <div class="section-heading">
-            <h2>About Me</h2>
-            <p>Developer, problem solver and infrastructure specialist.</p>
-        </div>
-
-        <div class="about-content">
-
-            <p>
-                I am a Full-Stack Developer with more than
-                15 years of experience in web development,
-                backend engineering, mobile application development
-                and server infrastructure management.
-            </p>
-
-            <p>
-                My core expertise includes WHMCS development
-                and customization, Laravel application development,
-                PHP programming, Flutter mobile applications,
-                AWS cloud infrastructure and Linux server administration.
-            </p>
-
-            <p>
-                I have experience working with hosting platforms,
-                billing systems, IPTV/OTT solutions, e-commerce
-                applications, SaaS products and custom business software.
-            </p>
-
-            <p>
-                I can manage the complete development lifecycle,
-                including architecture, coding, API integrations,
-                deployment, server configuration, security,
-                performance optimization and ongoing maintenance.
-            </p>
-
-        </div>
-
+    <div class="heading">
+        <h2>About Me</h2>
+        <p>Development, cloud infrastructure and server management.</p>
     </div>
 
+    <div class="about-content">
+
+        <p>
+            I am a Full-Stack Developer with more than 15 years
+            of experience in software development, web applications,
+            mobile development and infrastructure management.
+        </p>
+
+        <p>
+            My core expertise includes WHMCS customization and
+            module development, Laravel applications, PHP backend
+            development, Flutter Android and iOS applications,
+            AWS and Google Cloud infrastructure.
+        </p>
+
+        <p>
+            I also manage Linux servers, configure Apache and Nginx,
+            optimize databases, handle server migrations,
+            configure firewalls, SSL, VPN networking and
+            production environments.
+        </p>
+
+        <p>
+            I can manage the complete project lifecycle,
+            from development and API integration to cloud deployment,
+            server administration, monitoring and maintenance.
+        </p>
+
+    </div>
+</div>
 </section>
 
 
-<!-- TECHNICAL EXPERTISE -->
+<!-- EXPERTISE -->
 <section id="expertise">
+<div class="container">
 
-    <div class="container">
+    <div class="heading">
+        <h2>Technical Expertise</h2>
+        <p>My core development and infrastructure capabilities.</p>
+    </div>
 
-        <div class="section-heading">
-            <h2>Technical Expertise</h2>
-            <p>Technologies and platforms I work with.</p>
+    <div class="skills">
+
+        <!-- WHMCS -->
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>WHMCS Development</h3>
+            <p>Hosting automation, billing systems and WHMCS customization.</p>
+            <ul>
+                <li>Custom WHMCS Modules</li>
+                <li>Payment Gateway Integration</li>
+                <li>Provisioning Modules</li>
+                <li>WHMCS Hooks & API</li>
+                <li>Domain Registrar Integration</li>
+                <li>Hosting Automation</li>
+                <li>Client Area Customization</li>
+                <li>WHMCS Troubleshooting</li>
+            </ul>
         </div>
 
-        <div class="skills">
+        <!-- LARAVEL -->
+        <div class="skill-card">
+            <div class="skill-icon">🚀</div>
+            <h3>Laravel & PHP Development</h3>
+            <p>Custom web applications and scalable backend systems.</p>
+            <ul>
+                <li>Laravel Development</li>
+                <li>Custom PHP Applications</li>
+                <li>REST API Development</li>
+                <li>MySQL & MariaDB</li>
+                <li>Database Optimization</li>
+                <li>Authentication & Security</li>
+                <li>Admin Dashboards</li>
+                <li>Third-Party Integrations</li>
+            </ul>
+        </div>
 
-            <!-- WHMCS -->
-            <div class="skill-card">
+        <!-- FLUTTER -->
+        <div class="skill-card">
+            <div class="skill-icon">📱</div>
+            <h3>Flutter Development</h3>
+            <p>Cross-platform mobile apps for Android and iOS.</p>
+            <ul>
+                <li>Android & iOS Applications</li>
+                <li>Flutter & Dart</li>
+                <li>REST API Integration</li>
+                <li>Payment Integration</li>
+                <li>Firebase Integration</li>
+                <li>SQLite & Local Storage</li>
+                <li>Push Notifications</li>
+                <li>App Deployment</li>
+            </ul>
+        </div>
 
-                <div class="skill-icon">⚙️</div>
+        <!-- AWS -->
+        <div class="skill-card">
+            <div class="skill-icon">☁️</div>
+            <h3>AWS Cloud Management</h3>
+            <p>Cloud infrastructure deployment and administration.</p>
+            <ul>
+                <li>AWS EC2 Management</li>
+                <li>Cloud Infrastructure Setup</li>
+                <li>Instance Configuration</li>
+                <li>Security Groups & Networking</li>
+                <li>Storage & Backup Management</li>
+                <li>Cloud Deployment</li>
+                <li>Server Monitoring</li>
+                <li>Infrastructure Optimization</li>
+            </ul>
+        </div>
 
-                <h3>WHMCS Development</h3>
+        <!-- GCP -->
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>Google Cloud Platform (GCP)</h3>
+            <p>Google Cloud infrastructure and virtual server management.</p>
+            <ul>
+                <li>Google Compute Engine</li>
+                <li>Cloud VM Management</li>
+                <li>Cloud Networking</li>
+                <li>Firewall Configuration</li>
+                <li>Cloud Storage</li>
+                <li>Instance Deployment</li>
+                <li>Backup & Monitoring</li>
+                <li>Cloud Infrastructure Management</li>
+            </ul>
+        </div>
 
-                <p>
-                    Complete WHMCS customization, automation
-                    and hosting business solutions.
-                </p>
+        <!-- LINUX -->
+        <div class="skill-card">
+            <div class="skill-icon">🐧</div>
+            <h3>Linux Server Administration</h3>
+            <p>Server administration, security and production troubleshooting.</p>
+            <ul>
+                <li>Ubuntu & Linux Administration</li>
+                <li>Apache & Nginx</li>
+                <li>PHP & MySQL Configuration</li>
+                <li>SSL & Let's Encrypt</li>
+                <li>Firewall & Server Security</li>
+                <li>DNS & Networking</li>
+                <li>VPN & WireGuard</li>
+                <li>Backup & Disaster Recovery</li>
+                <li>Server Performance Optimization</li>
+            </ul>
+        </div>
 
-                <ul>
-                    <li>Custom WHMCS Modules</li>
-                    <li>Payment Gateway Integration</li>
-                    <li>Server Provisioning Modules</li>
-                    <li>WHMCS Hooks & API</li>
-                    <li>Automation & Customization</li>
-                    <li>WHMCS Troubleshooting</li>
-                    <li>Third-Party Integrations</li>
-                    <li>Performance Optimization</li>
-                </ul>
-
-            </div>
-
-
-            <!-- LARAVEL -->
-            <div class="skill-card">
-
-                <div class="skill-icon">🚀</div>
-
-                <h3>Laravel & PHP Development</h3>
-
-                <p>
-                    Custom web applications, scalable backend
-                    systems and business platforms.
-                </p>
-
-                <ul>
-                    <li>Laravel Application Development</li>
-                    <li>REST API Development</li>
-                    <li>Admin Dashboards</li>
-                    <li>MySQL & MariaDB</li>
-                    <li>Database Optimization</li>
-                    <li>Authentication & Security</li>
-                    <li>Third-Party API Integration</li>
-                    <li>Custom PHP Applications</li>
-                </ul>
-
-            </div>
-
-
-            <!-- FLUTTER -->
-            <div class="skill-card">
-
-                <div class="skill-icon">📱</div>
-
-                <h3>Flutter Development</h3>
-
-                <p>
-                    Cross-platform mobile applications
-                    for Android and iOS.
-                </p>
-
-                <ul>
-                    <li>Android & iOS Applications</li>
-                    <li>Flutter App Development</li>
-                    <li>REST API Integration</li>
-                    <li>Payment Gateway Integration</li>
-                    <li>Firebase Integration</li>
-                    <li>SQLite & Local Storage</li>
-                    <li>Push Notifications</li>
-                    <li>App Deployment & Maintenance</li>
-                </ul>
-
-            </div>
-
-
-            <!-- AWS -->
-            <div class="skill-card">
-
-                <div class="skill-icon">☁️</div>
-
-                <h3>AWS Cloud Management</h3>
-
-                <p>
-                    Cloud infrastructure configuration,
-                    deployment and management.
-                </p>
-
-                <ul>
-                    <li>AWS EC2 Management</li>
-                    <li>Cloud Infrastructure Setup</li>
-                    <li>Instance Configuration</li>
-                    <li>Security Groups & Networking</li>
-                    <li>Storage & Backup Management</li>
-                    <li>Cloud Deployment</li>
-                    <li>Server Monitoring</li>
-                    <li>Infrastructure Optimization</li>
-                </ul>
-
-            </div>
-
-
-            <!-- LINUX -->
-            <div class="skill-card">
-
-                <div class="skill-icon">🐧</div>
-
-                <h3>Linux Server Administration</h3>
-
-                <p>
-                    Linux server setup, administration,
-                    security and troubleshooting.
-                </p>
-
-                <ul>
-                    <li>Ubuntu Server Administration</li>
-                    <li>Apache & Nginx Configuration</li>
-                    <li>PHP & MySQL Server Setup</li>
-                    <li>SSL & Let's Encrypt</li>
-                    <li>Firewall & Server Security</li>
-                    <li>DNS & Networking</li>
-                    <li>VPN & WireGuard Configuration</li>
-                    <li>Backup & Disaster Recovery</li>
-                    <li>Server Performance Optimization</li>
-                    <li>Logs & Troubleshooting</li>
-                </ul>
-
-            </div>
-
-
-            <!-- DEVOPS -->
-            <div class="skill-card">
-
-                <div class="skill-icon">🖥️</div>
-
-                <h3>Server & DevOps Solutions</h3>
-
-                <p>
-                    Server deployment, automation,
-                    infrastructure and production management.
-                </p>
-
-                <ul>
-                    <li>Server Migration</li>
-                    <li>Production Deployment</li>
-                    <li>Git & Deployment Workflows</li>
-                    <li>PM2 Process Management</li>
-                    <li>Docker & Virtualization</li>
-                    <li>Proxmox & VMware</li>
-                    <li>Hetzner & DigitalOcean</li>
-                    <li>Monitoring & Troubleshooting</li>
-                </ul>
-
-            </div>
-
+        <!-- DEVOPS -->
+        <div class="skill-card">
+            <div class="skill-icon">🖥️</div>
+            <h3>DevOps & Virtualization</h3>
+            <p>Infrastructure deployment, automation and maintenance.</p>
+            <ul>
+                <li>Server Migration</li>
+                <li>Docker</li>
+                <li>Git & Deployment</li>
+                <li>PM2 Process Management</li>
+                <li>Proxmox</li>
+                <li>VMware</li>
+                <li>Hetzner & DigitalOcean</li>
+                <li>Server Monitoring</li>
+            </ul>
         </div>
 
     </div>
-
+</div>
 </section>
 
 
 <!-- TECHNOLOGIES -->
 <section class="tech-section">
+<div class="container">
 
-    <div class="container">
-
-        <div class="section-heading">
-            <h2>Tools & Technologies</h2>
-            <p>Development and infrastructure ecosystem.</p>
-        </div>
-
-        <div class="tech-list">
-
-            <span class="tech-item">PHP</span>
-            <span class="tech-item">Laravel</span>
-            <span class="tech-item">Flutter</span>
-            <span class="tech-item">Dart</span>
-            <span class="tech-item">WHMCS</span>
-            <span class="tech-item">MySQL</span>
-            <span class="tech-item">MariaDB</span>
-            <span class="tech-item">AWS</span>
-            <span class="tech-item">Ubuntu</span>
-            <span class="tech-item">Linux</span>
-            <span class="tech-item">Apache</span>
-            <span class="tech-item">Nginx</span>
-            <span class="tech-item">Docker</span>
-            <span class="tech-item">Git</span>
-            <span class="tech-item">REST API</span>
-            <span class="tech-item">Firebase</span>
-            <span class="tech-item">Proxmox</span>
-            <span class="tech-item">VMware</span>
-            <span class="tech-item">WireGuard</span>
-            <span class="tech-item">Cloudflare</span>
-
-        </div>
-
+    <div class="heading">
+        <h2>Tools & Technologies</h2>
+        <p>Platforms and technologies across my development workflow.</p>
     </div>
 
+    <div class="tech-list">
+        <span class="tech-item">WHMCS</span>
+        <span class="tech-item">PHP</span>
+        <span class="tech-item">Laravel</span>
+        <span class="tech-item">Flutter</span>
+        <span class="tech-item">Dart</span>
+        <span class="tech-item">MySQL</span>
+        <span class="tech-item">MariaDB</span>
+        <span class="tech-item">AWS</span>
+        <span class="tech-item">Google Cloud</span>
+        <span class="tech-item">Ubuntu</span>
+        <span class="tech-item">Linux</span>
+        <span class="tech-item">Apache</span>
+        <span class="tech-item">Nginx</span>
+        <span class="tech-item">Docker</span>
+        <span class="tech-item">Git</span>
+        <span class="tech-item">REST API</span>
+        <span class="tech-item">Firebase</span>
+        <span class="tech-item">Proxmox</span>
+        <span class="tech-item">VMware</span>
+        <span class="tech-item">WireGuard</span>
+        <span class="tech-item">Cloudflare</span>
+        <span class="tech-item">DigitalOcean</span>
+        <span class="tech-item">Hetzner</span>
+    </div>
+
+</div>
 </section>
 
 
 <!-- SERVICES -->
 <section id="services">
+<div class="container">
 
-    <div class="container">
+    <div class="heading">
+        <h2>Professional Services</h2>
+        <p>Complete solutions for businesses and technology companies.</p>
+    </div>
 
-        <div class="section-heading">
-            <h2>What I Can Do For You</h2>
-            <p>End-to-end development and infrastructure services.</p>
+    <div class="services">
+
+        <div class="service">
+            <h3>WHMCS Development & Integration</h3>
+            <p>
+                Custom modules, payment gateways, provisioning,
+                hooks, API integrations and hosting automation.
+            </p>
         </div>
 
-        <div class="services">
+        <div class="service">
+            <h3>Laravel & PHP Applications</h3>
+            <p>
+                Custom web applications, APIs, SaaS platforms,
+                admin dashboards and business management systems.
+            </p>
+        </div>
 
-            <div class="service">
-                <h3>WHMCS Development & Customization</h3>
-                <p>
-                    Custom modules, payment gateway integration,
-                    provisioning automation, hooks, APIs and
-                    WHMCS troubleshooting.
-                </p>
-            </div>
+        <div class="service">
+            <h3>Flutter Mobile Applications</h3>
+            <p>
+                Android and iOS app development, API integration,
+                payment systems and application maintenance.
+            </p>
+        </div>
 
-            <div class="service">
-                <h3>Laravel & PHP Applications</h3>
-                <p>
-                    Custom web applications, REST APIs,
-                    SaaS platforms, dashboards and
-                    business management systems.
-                </p>
-            </div>
+        <div class="service">
+            <h3>AWS & GCP Cloud Management</h3>
+            <p>
+                Cloud VM deployment, infrastructure configuration,
+                networking, security, backups and monitoring.
+            </p>
+        </div>
 
-            <div class="service">
-                <h3>Flutter Mobile Applications</h3>
-                <p>
-                    Android and iOS app development,
-                    API integration, payment systems
-                    and application maintenance.
-                </p>
-            </div>
+        <div class="service">
+            <h3>Linux Server Management</h3>
+            <p>
+                Ubuntu administration, Apache, Nginx, SSL,
+                firewalls, VPN, databases and performance optimization.
+            </p>
+        </div>
 
-            <div class="service">
-                <h3>AWS Cloud Infrastructure</h3>
-                <p>
-                    AWS EC2 setup, cloud deployment,
-                    infrastructure configuration,
-                    backup and monitoring.
-                </p>
-            </div>
-
-            <div class="service">
-                <h3>Linux Server Management</h3>
-                <p>
-                    Ubuntu administration, Apache,
-                    Nginx, PHP, MySQL, SSL, firewall,
-                    server security and optimization.
-                </p>
-            </div>
-
-            <div class="service">
-                <h3>Server Migration & Troubleshooting</h3>
-                <p>
-                    Server migration, website migration,
-                    database troubleshooting, performance
-                    tuning and production support.
-                </p>
-            </div>
-
+        <div class="service">
+            <h3>DevOps & Server Migration</h3>
+            <p>
+                Production deployments, server migration,
+                troubleshooting, infrastructure maintenance
+                and monitoring.
+            </p>
         </div>
 
     </div>
-
+</div>
 </section>
 
 
 <!-- PORTFOLIO -->
 <section class="projects" id="portfolio">
+<div class="container">
 
-    <div class="container">
+    <div class="heading">
+        <h2>My Portfolio</h2>
+        <p>Selected websites and live project references.</p>
+    </div>
 
-        <div class="section-heading">
-            <h2>My Portfolio</h2>
-            <p>Selected projects and development references.</p>
+    <div class="project-grid">
+
+        <div class="project">
+            <div class="project-number">PROJECT 01</div>
+            <span class="project-type">WHMCS Development</span>
+            <h3>WHMCS Ninja</h3>
+            <p>
+                WHMCS development and customization reference
+                for hosting automation and modules.
+            </p>
+            <a href="https://whmcsninja.com/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
         </div>
 
-        <div class="project-grid">
+        <div class="project">
+            <div class="project-number">PROJECT 02</div>
+            <span class="project-type">WHMCS Live Installation</span>
+            <h3>Jetnet Client Portal</h3>
+            <p>
+                Live WHMCS client portal reference for hosting
+                services, customer billing and account management.
+            </p>
+            <a href="https://cp1.jetnet.ch/" target="_blank" rel="noopener noreferrer">
+                Visit Client Portal →
+            </a>
+        </div>
 
+        <div class="project">
+            <div class="project-number">PROJECT 03</div>
+            <span class="project-type">Web Platform</span>
+            <h3>QrOwner</h3>
+            <p>
+                QR-based digital solution and online
+                platform reference.
+            </p>
+            <a href="https://qrowner.in/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
+        </div>
 
-            <div class="project">
+        <div class="project">
+            <div class="project-number">PROJECT 04</div>
+            <span class="project-type">Web Application</span>
+            <h3>ScanMyCafe</h3>
+            <p>
+                Digital cafe solution and QR-based
+                customer experience platform.
+            </p>
+            <a href="https://scanmycafe.com/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
+        </div>
 
-                <div class="project-number">PROJECT 01</div>
+        <div class="project">
+            <div class="project-number">PROJECT 05</div>
+            <span class="project-type">Web Platform</span>
+            <h3>OpenSetu</h3>
+            <p>
+                Web development project and online
+                platform reference.
+            </p>
+            <a href="http://www.opensetu.in/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
+        </div>
 
-                <h3>WHMCS Ninja</h3>
+        <div class="project">
+            <div class="project-number">PROJECT 06</div>
+            <span class="project-type">Streaming Platform</span>
+            <h3>Jetstream Live</h3>
+            <p>
+                Live streaming and digital entertainment
+                platform reference.
+            </p>
+            <a href="https://jetstreamlive.tv/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
+        </div>
 
-                <p>
-                    WHMCS development and customization
-                    portfolio reference for hosting automation,
-                    integrations and modules.
-                </p>
-
-                <a href="https://whmcsninja.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
-            <div class="project">
-
-                <div class="project-number">PROJECT 02</div>
-
-                <h3>QrOwner</h3>
-
-                <p>
-                    QR-based digital solution and online
-                    platform project reference.
-                </p>
-
-                <a href="https://qrowner.in/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
-            <div class="project">
-
-                <div class="project-number">PROJECT 03</div>
-
-                <h3>ScanMyCafe</h3>
-
-                <p>
-                    Digital cafe solution and QR-based
-                    customer experience platform.
-                </p>
-
-                <a href="https://scanmycafe.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
-            <div class="project">
-
-                <div class="project-number">PROJECT 04</div>
-
-                <h3>OpenSetu</h3>
-
-                <p>
-                    Web development project and online
-                    platform reference.
-                </p>
-
-                <a href="http://www.opensetu.in/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
-            <div class="project">
-
-                <div class="project-number">PROJECT 05</div>
-
-                <h3>Jetstream Live</h3>
-
-                <p>
-                    Live streaming and digital entertainment
-                    platform project reference.
-                </p>
-
-                <a href="https://jetstreamlive.tv/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
-            <div class="project">
-
-                <div class="project-number">PROJECT 06</div>
-
-                <h3>JeteSIM</h3>
-
-                <p>
-                    eSIM-related digital product and
-                    mobile application platform reference.
-                </p>
-
-                <a href="https://jetesim.app/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit Website →
-                </a>
-
-            </div>
-
-
+        <div class="project">
+            <div class="project-number">PROJECT 07</div>
+            <span class="project-type">Mobile & Digital Platform</span>
+            <h3>JeteSIM</h3>
+            <p>
+                eSIM-related digital product and mobile
+                application platform reference.
+            </p>
+            <a href="https://jetesim.app/" target="_blank" rel="noopener noreferrer">
+                Visit Website →
+            </a>
         </div>
 
     </div>
-
+</div>
 </section>
 
 
 <!-- CONTACT -->
 <section class="cta" id="contact">
+<div class="container">
 
-    <div class="container">
+    <h2>Let's Build Something Great</h2>
 
-        <h2>Have a Project in Mind?</h2>
+    <p>
+        Looking for an experienced developer for WHMCS,
+        Laravel, Flutter, AWS, GCP or Linux server management?
+        Let's discuss your project.
+    </p>
 
-        <p>
-            Need help with WHMCS, Laravel, Flutter,
-            AWS or Linux server management?
-            Let's discuss your requirements.
-        </p>
+    <div class="contact-details">
 
-        <a href="mailto:rajukumarguptagupta@gmail.com"
-           class="email-link">
-            rajukumarguptagupta@gmail.com
-        </a>
-
-        <br>
-
-        <a href="mailto:rajukumarguptagupta@gmail.com"
-           class="btn">
-            Contact Me
+        <a href="mailto:rajukumarguptagupta@gmail.com">
+            ✉ rajukumarguptagupta@gmail.com
         </a>
 
     </div>
 
+    <a href="mailto:rajukumarguptagupta@gmail.com" class="btn">
+        Contact Me
+    </a>
+
+</div>
 </section>
 
 
 <!-- FOOTER -->
 <footer>
-
     <p>
-        © <span id="year"></span>
-        Raju Kumar Gupta. All Rights Reserved.
+        © <span id="year"></span> Raju Kumar Gupta.
+        All Rights Reserved.
     </p>
 
     <p>
-        WHMCS | Laravel | Flutter | AWS | Linux
+        WHMCS | Laravel | Flutter | AWS | GCP | Linux | DevOps
     </p>
-
 </footer>
 
 
 <script>
-    document.getElementById("year").textContent =
-        new Date().getFullYear();
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
